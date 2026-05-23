@@ -1,0 +1,35 @@
+{
+  "name": "rag_book",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "query": "node ebook-query.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ant-design/icons-vue": "^7.0.1",
+    "@chatui/core": "^3.7.0",
+    "@langchain/community": "^1.1.22",
+    "@langchain/openai": "^1.2.12",
+    "@langchain/textsplitters": "^1.0.1",
+    "@zilliz/milvus2-sdk-node": "^2.6.10",
+    "ant-design-vue": "^4.2.6",
+    "dotenv": "^17.3.1",
+    "epub2": "^3.0.2",
+    "html-to-text": "^9.0.5",
+    "marked": "^18.0.4",
+    "openai": "^6.39.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "vue": "^3.5.34"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.7",
+    "vite": "^8.0.14"
+  }
+}
